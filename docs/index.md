@@ -45,9 +45,10 @@ mkdocs serve
 
 ## About
 
-I am an assistant professor at <a href="https://uco.edu/">University of Central Oklahoma</a>. I obtained my Ph.D. degree in the department of computer science and engineering at University of South Carolina.<br>
+I am an assistant professor at <a href="https://uco.edu/">University of Central Oklahoma</a>. I obtained my Ph.D. degree in the department of computer science and engineering at University of South Carolina. My main research interest is <span style="color:blue">Cybersecurity, Artificial Intelligence, Mobile Computing, and Computing Education</span>.
 <br>
-My main research interest is Cybersecurity, Mobile Computing, and AI. I am also active in the computing education research community and have been involved in organizing multiple conferences under ACM SIGCSE and SIGCITE. I additionally serve on the editorial boards of four academic journals.
+<br>
+ I have been actively involved in organizing multiple ACM/IEEE/EAI conferences. I regularly serve as a PC member for academic conferences, including NDSS, RAID, ACSAC, EuroS&P, ASIACCS, SecureCom, GLOBECOM, ICC, etc. I am additionally on the editorial boards of four academic journals (ACM TOCE, DTRAP, FGCS, and CSI). 
 <br>
 <br>
 I am the graduate program director at the department of computer science. If you are a prospective student interested in our programs, or if you are already enrolled and need advisement about your college journey, please email <csgrad@uco.edu>. <br>
