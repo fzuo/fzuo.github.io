@@ -10,7 +10,7 @@
 
 - EAI International Conference on Mobile and Ubiquitous Systems: Computing, Networking and Services (MobiQuitous), 2026
 
-- International Conference on Security and Cryptography (SECRYPT), 2026
+- International Conference on Security and Cryptography (SECRYPT), 2026-2027
 
 - International Symposium on Research in Attacks, Intrusions and Defenses (<a href="https://raid2024.github.io/">RAID</a>), 2024-2026
 
@@ -39,17 +39,17 @@
 
 <b> Organizing Role </b>
 
-- ACM Virtual Global Computing Education Conference (SIGCSE Virtual): Program Committee & Tutorials Co-Chair, 2026
+- IEEE International Conference on JointCloud Computing (JCC): Program Committee Co-Chair, 2027
+
+- IEEE International Congress on Intelligent and Service-Oriented Systems Engineering (CISOSE): Organization Committee & Publicity Co-Chair, 2027
+
+- ACM Virtual Global Computing Education Conference (SIGCSE Virtual): Tutorials Co-Chair, 2026
 
 - ACM Annual Conference on Cybersecurity and Information Technology Education (SIGCITE): Steering Committee & Registration Chair, 2025
 
 - International Workshop on Edge Intelligence and Vehicular Networks (co-located with IEEE MASS): General Co-Chair, 2024-2026
 
 - EAI International Conference on Mobile Computing, Applications and Services (MobiCASE): Program Committee Co-Chair, 2026
-
-- IEEE International Congress on Intelligent and Service-Oriented Systems Engineering (CISOSE): Organization Committee & Publicity Co-Chair, 2027
-
-- IEEE International Conference on JointCloud Computing (JCC): Program Committee Co-Chair, 2027
 
 - IEEE/ACIS International Conference on Software Engineering Research, Management and Applications (SERA): Special Session Chair, 2023-2024; Publicity Co-Chair, 2023, 2025
 

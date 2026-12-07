@@ -48,7 +48,7 @@ mkdocs serve
 I am an assistant professor at <a href="https://uco.edu/">University of Central Oklahoma</a>. I obtained my Ph.D. degree in the department of computer science and engineering at University of South Carolina. My main research interest is <span style="color:blue">Cybersecurity, Artificial Intelligence, Mobile Computing, and Computing Education</span>.
 <br>
 <br>
- I have been actively involved in organizing multiple ACM/IEEE/EAI conferences and regularly serve as a PC member for cybersecurity/networking/AI venues. I am also on the editorial boards of four academic journals (ACM TOCE, DTRAP, FGCS, and CSI).
+ I have been actively involved in organizing multiple ACM/IEEE/EAI conferences and regularly serve as a PC member for cybersecurity/networking/AI venues. I am also on the editorial boards of four academic journals.
 <br>
 <br>
 I am the graduate program director at the department of computer science. If you are a prospective student interested in our programs, or if you are already enrolled and need advisement about your college journey, please email <csgrad@uco.edu>. <br>
@@ -57,7 +57,7 @@ I am the graduate program director at the department of computer science. If you
 
 - Our speical issue at "Computers, Materials & Continua" is calling for submissions. See more details <a href="https://www.techscience.com/cmc/special_detail/collaborative-intelligence">here</a>.
 
-- I will be working on the program committees of NDSS'27, ASIACCS'27, ICC'27, and SecureComm'27.
+- I will be working on the program committees of NDSS'27, ASIACCS'27, SecureComm'27, and SECRYPT'27.
 
 - I will serve as the PC Co-Chair of <a href="https://ieee-cisose-congress.org/2027/jcc/committees/">18th IEEE International Conference on JointCloud Computing (JCC 2027)</a>, which is ranked by CCF. We look forward to your innovative research submissions and meeting you in Oxford, UK.
 
@@ -77,7 +77,7 @@ I am the graduate program director at the department of computer science. If you
 
 <li style="margin:0; margin-bottom:5px;">Visited Boca Raton, Florida, and presented our work at 38th IEEE International Conference on Tools with Artificial Intelligence (Nov. 2-4, 2026).</li>
 
-<li style="margin:0; margin-bottom:5px;">Successfully organized 3randd International Workshop on Edge Intelligence and Vehicular Networks in conjunction with IEEE MASS'26 in Hong Kong, China, Oct. 2026.</li>
+<li style="margin:0; margin-bottom:5px;">Successfully organized 3rd International Workshop on Edge Intelligence and Vehicular Networks in conjunction with IEEE MASS'26 in Hong Kong, China, Oct. 2026.</li>
 
 <li style="margin:0; margin-bottom:5px;">Attended Oklahoma City Cybersecurity Conference, a FutureCon event, which was held in Oklahoma City, OK (Sep. 3, 2026). </li>
 
