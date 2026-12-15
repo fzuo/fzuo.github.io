@@ -51,7 +51,7 @@ I am an assistant professor at <a href="https://uco.edu/">University of Central 
  I have been actively involved in organizing multiple ACM/IEEE/EAI conferences and regularly serve as a PC member for cybersecurity/networking/AI venues. I am also on the editorial boards of four academic journals.
 <br>
 <br>
-I am the graduate program director at the department of computer science. If you are a prospective student interested in our programs, or if you are already enrolled and need advisement about your college journey, please email <csgrad@uco.edu>. <br>
+I am the graduate program director at the department of computer science. If you are a prospective student interested in our programs, or if you are already enrolled and need advisement about your college journey, please email <span style="color: #4051b5;">csgrad@uco.edu</span>. <br>
 
 ## News and Ads :mega:
 
