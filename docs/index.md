@@ -45,7 +45,7 @@ mkdocs serve
 
 ## About
 
-I am an assistant professor at <a href="https://uco.edu/">University of Central Oklahoma</a>. I obtained my Ph.D. degree in the department of computer science and engineering at University of South Carolina. My main research interest is <span style="color: var(--link-color);">Cybersecurity, Artificial Intelligence, Mobile Computing, and Computing Education</span>.
+I am an assistant professor at <a href="https://uco.edu/">University of Central Oklahoma</a>. I obtained my Ph.D. degree in the department of computer science and engineering at University of South Carolina. My main research interest is <span style="color: #4051b5;">Cybersecurity, Artificial Intelligence, Mobile Computing, and Computing Education</span>.
 <br>
 <br>
  I have been actively involved in organizing multiple ACM/IEEE/EAI conferences and regularly serve as a PC member for cybersecurity/networking/AI venues. I am also on the editorial boards of four academic journals.
