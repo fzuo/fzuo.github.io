@@ -3,7 +3,7 @@
 ## 2026 :pushpin:
 
 
-- **F. Zuo**, H. Chi, S. Jiang, L. Wu, Y. Song, and X. Zhang. "A systematic review on the impact of generative AI in programming education for novice learners", 27th Annual ACM Conference on Cybersecurity and Information Technology Education (SIGCITE), Wilmington, USA, 2026
+- **F. Zuo**, H. Chi, S. Jiang, L. Wu, Y. Song, and X. Zhang. "A systematic review on the impact of generative AI in programming education for novice learners", 27th Annual ACM Conference on Cybersecurity and Information Technology Education (SIGCITE), Wilmington, USA, 2026 [:page_facing_up:](https://dl.acm.org/doi/full/10.1145/3857770.3858233)
 
 - **F. Zuo**, J. Rhee, Y. Choe, and H. Chi. "Context-aware embeddings of system events via LLMs towards fine-grained threat detection", 22nd International Conference on Artificial Intelligence Applications and Innovations, Chania, Greece, 2026 [:page_facing_up:](https://link.springer.com/chapter/10.1007/978-3-032-30805-4_12)
 
@@ -29,16 +29,16 @@
 
 - X. Ma, Z. Yin, **F. Zuo**, H. Chi, and Y. Zhang. "Digital twin administration for communication service provision in Internet of vehicles", 15th IEEE/CIC International Conference on Communications in China (ICCC), Wuhan, China, 2026
 
-- X. Zhang, Y. Song, **F. Zuo**, X. Qu, and X. Li. "A general vision-language framework for cellular toxicity concentration grading from phase-contrast microscopy", 38th IEEE International Conference on Tools with Artificial Intelligence (ICTAI), Boca Raton, USA, 2026
+- X. Zhang, Y. Song, **F. Zuo**, X. Qu, and X. Li. "A general vision-language framework for cellular toxicity concentration grading from phase-contrast microscopy", 38th IEEE International Conference on Tools with Artificial Intelligence (ICTAI), Boca Raton, USA, 2026 [:page_facing_up:](https://ieeexplore.ieee.org/document/11828586)
 
-- N. Kadkhodazadeh, O. Leitzell, S. Chand, Y. Song, **F. Zuo**, C. Wu, and X. Zhang. "IBNet: Inverted bottleneck network for lightweight automatic speech recognition", 24th IEEE/ACIS International Conference on Software Engineering Research, Management and Applications (SERA), Towson, USA, 2026
+- N. Kadkhodazadeh, O. Leitzell, S. Chand, Y. Song, **F. Zuo**, C. Wu, and X. Zhang. "IBNet: Inverted bottleneck network for lightweight automatic speech recognition", 24th IEEE/ACIS International Conference on Software Engineering Research, Management and Applications (SERA), Towson, USA, 2026 [:page_facing_up:](https://ieeexplore.ieee.org/abstract/document/11618616)
 
 
 ## 2025
 
 - **F. Zuo**, J. Rhee, Y. Choe, C. Fu, and X. Qu. "Few-shot learning-based cyber incident detection with augmented context intelligence", 49th IEEE Annual Computer, Software, and Applications Conference (COMPSAC), Toronto, Canada, 2025 [:page_facing_up:](https://ieeexplore.ieee.org/document/11126786)
 
-- **F. Zuo**, G. Qian, X. Qu, J. Rhee, and J. Fu. "Revisiting the capability of GPT in solving coding problems: A lesson from programming with recursion", 26th Annual ACM Conference on Cybersecurity and Information Technology Education (SIGCITE), Sacramento, USA, 2025 [:page_facing_up:](https://dl.acm.org/doi/10.1145/3769694.3771150)
+- **F. Zuo**, G. Qian, X. Qu, J. Rhee, and J. Fu. "Revisiting the capability of GPT in solving coding problems: A lesson from programming with recursion", 26th Annual ACM Conference on Cybersecurity and Information Technology Education (SIGCITE), Sacramento, USA, 2025 [:page_facing_up:](https://dl.acm.org/doi/10.1145/3769694.3771150?cid=99660939141)
 
 - F. Li, **F. Zuo**, and G. Gupta. "Exploring answer set programming for provenance graph-based cyber threat detection: A novel approach", 27th International Symposium on Practical Aspects of Declarative Languages (PADL), Denver, USA, 2025 [:page_facing_up:](https://link.springer.com/chapter/10.1007/978-3-031-84924-4_15)
 
@@ -58,7 +58,7 @@
 
 - **F. Zuo**, C. Tompkins, Q. Zeng, L. Luo, Y. Choe, and J. Rhee. "BinSimDB: Benchmark dataset construction for fine-grained binary code similarity analysis", 20th EAI International Conference on Security and Privacy in Communication Networks (SecureComm), Dubai, UAE, 2024 [:page_facing_up:](https://arxiv.org/abs/2410.10163) 
 
-- C. Fu, X. Du, Q. Zeng, Z. Zhao, **F. Zuo**, and J. Di. "Seeing is believing: Extracting semantic information from video for verifying IoT events", 17th ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec), Seoul, Korea, 2024 [:page_facing_up:](https://dl.acm.org/doi/abs/10.1145/3643833.3656124)
+- C. Fu, X. Du, Q. Zeng, Z. Zhao, **F. Zuo**, and J. Di. "Seeing is believing: Extracting semantic information from video for verifying IoT events", 17th ACM Conference on Security and Privacy in Wireless and Mobile Networks (WiSec), Seoul, Korea, 2024 [:page_facing_up:](https://dl.acm.org/doi/10.1145/3643833.3656124?cid=99660939141)
 
 - J. Rhee, **F. Zuo**, Y. Choe, C. Tompkins, and J. Oh. "GrizzlyBay: Retroactive SBOM with automated identification for legacy binaries", 44th IEEE Military Communications Conference (MILCOM), Washington, DC, 2024 
 
@@ -82,7 +82,7 @@
 
 ## 2023
 
-- **F. Zuo**, J. Rhee, Y. Kim, J. Oh, and G. Qian. "A comprehensive dataset towards hands-on experience enhancement in a research-involved cybersecurity program", 24th ACM Annual Conference on Information Technology Education (SIGITE), Marietta, GA, 2023 [:page_facing_up:](https://dl.acm.org/doi/10.1145/3585059.3611416)
+- **F. Zuo**, J. Rhee, Y. Kim, J. Oh, and G. Qian. "A comprehensive dataset towards hands-on experience enhancement in a research-involved cybersecurity program", 24th ACM Annual Conference on Information Technology Education (SIGITE), Marietta, GA, 2023 [:page_facing_up:](https://dl.acm.org/doi/10.1145/3585059.3611416?cid=99660939141)
 
 - **F. Zuo**, X. Zhang, Y. Song, J. Rhee, and J. Fu. "Commit message can help: Security patch detection in open source software via Transformer", 21st IEEE/ACIS International Conference on Software Engineering Research, Management and Applications, Orlando, FL, 2023 [:page_facing_up:](https://github.com/fzuo/Patch-Commits-Study/blob/master/papers/Commit_Message_Can_Help.pdf)
 
@@ -104,19 +104,20 @@
 
 ## Earlier Publications
 
-- C. Wu, X. Li, **F. Zuo**, L. Luo, X. Du, J. Di, and Q. Zeng. "Use it-no need to shake it! Accurate implicit authentication for everyday objects with smart sensing", Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, vol 6, No. 3, pp. 1–25. 2022
+- C. Wu, X. Li, **F. Zuo**, L. Luo, X. Du, J. Di, and Q. Zeng. "Use it-no need to shake it! Accurate implicit authentication for everyday objects with smart sensing", Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies, vol 6, No. 3, pp. 1–25. 2022 [:page_facing_up:](https://dl.acm.org/doi/10.1145/3550322?cid=99660939141)
 
-- **F. Zuo**, and Q. Zeng. "Exploiting the sensitivity of L2 adversarial examples to erase-and-restore", 16th ACM ASIA Conference on Computer and Communications Security (ASIACCS), Hong Kong, China, 2021
+- **F. Zuo**, and Q. Zeng. "Exploiting the sensitivity of L2 adversarial examples to erase-and-restore", 16th ACM ASIA Conference on Computer and Communications Security (ASIACCS), Hong Kong, China, 2021 [:page_facing_up:](https://dl.acm.org/doi/10.1145/3433210.3437529?cid=99660939141)
 
-- L. Luo, Q. Zeng, B. Yang, **F. Zuo**, and J. Wang. "Westworld: Fuzzing-assisted remote dynamic symbolic execution of smart apps on IoT cloud platforms", Annual Computer Security Applications Conference (ACSAC), Austin, TX, 2021
+- L. Luo, Q. Zeng, B. Yang, **F. Zuo**, and J. Wang. "Westworld: Fuzzing-assisted remote dynamic symbolic execution of smart apps on IoT cloud platforms", Annual Computer Security Applications Conference (ACSAC), Austin, TX, 2021 [:page_facing_up:](https://dl.acm.org/doi/10.1145/3485832.3488022?cid=99660939141)
 
-- X. Li, F. Yan, **F. Zuo**, Q. Zeng, and L. Luo. "Touch well before use: Intuitive and secure authentication for IoT devices", 25th Annual International Conference on Mobile Computing and Networking (MobiCom), Los Cabos, Mexico, 2019
+- X. Li, F. Yan, **F. Zuo**, Q. Zeng, and L. Luo. "Touch well before use: Intuitive and secure authentication for IoT devices", 25th Annual International Conference on Mobile Computing and Networking (MobiCom), Los Cabos, Mexico, 2019 [:page_facing_up:](https://dl.acm.org/doi/10.1145/3300061.3345434?cid=99660939141)
 
 - **F. Zuo**, B. Yang, X. Li, Q. Zeng, and L. Luo. "Exploiting the inherent limitation of L0 adversarial examples", 22nd International Symposium on Research in Attacks, Intrusions and Defenses (RAID), Beijing, China, 2019
 
 - **F. Zuo**, X. Li, P. Young, L. Luo, Q. Zeng, and Z. Zhang. "Neural machine translation inspired binary code similarity comparison beyond function pairs", 26th Network and Distributed System Security Symposium (NDSS), San Diego, CA, 2019 (*\*This paper ranks as top 15* [*most citated paper*](https://scholar.google.com/citations?hl=en&vq=eng_computersecuritycryptography&view_op=list_hcore&venue=q2FcImd5qbgJ.2024) *of NDSS from 2019 to 2024*)
 
-- J. Qi, **F. Zuo**, H. Samet, and J. Yao. "K-regret queries using multiplicative utility functions", ACM Transactions on Database Systems (TODS), vol 43, No. 2, pp. 1-41. 2018
+- J. Qi, **F. Zuo**, H. Samet, and J. Yao. "K-regret queries using multiplicative utility functions", ACM Transactions on Database Systems (TODS), vol 43, No. 2, pp. 1-41. 2018 [:page_facing_up:](https://dl.acm.org/doi/10.1145/3230634?cid=99660939141)
+
 
 ## Translated Work
 
